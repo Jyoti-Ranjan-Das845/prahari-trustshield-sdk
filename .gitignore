@@ -12,9 +12,9 @@ server.pid
 # Training and research material are intentionally not part of the SDK package.
 data/
 reports/
-docs/
 demo/
 configs/
+docs/superpowers/
 *.zip
 *.tar
 *.tar.gz
