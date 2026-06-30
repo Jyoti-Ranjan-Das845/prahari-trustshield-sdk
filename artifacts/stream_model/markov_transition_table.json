@@ -1,0 +1,446 @@
+{
+  "state_counts": {
+    "login.user_id_entry.typing_rhythm.b6_60_80.instant_0_1s": 153,
+    "login.password_entry.typing_rhythm.b6_60_80.short_1_5s": 123,
+    "step_up_code.otp_entry.typing_rhythm.b6_60_80.short_1_5s": 115,
+    "general_navigation.nav_select.pointer_movement.b6_60_80.instant_0_1s": 17,
+    "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 122,
+    "payment_entry.amount_entry.typing_rhythm.b6_60_80.short_1_5s": 130,
+    "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.instant_0_1s": 12,
+    "payee_setup.recipient_entry.paste_autofill.b6_60_80.short_1_5s": 122,
+    "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": 38,
+    "payment_confirm.confirm_submit.pointer_movement.b3_10_20.short_1_5s": 19,
+    "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 120,
+    "login.password_entry.typing_rhythm.b7_80_100.instant_0_1s": 24,
+    "step_up_code.otp_entry.typing_rhythm.b7_80_100.short_1_5s": 71,
+    "general_navigation.nav_select.pointer_movement.b4_20_40.short_1_5s": 52,
+    "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 38,
+    "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.short_1_5s": 77,
+    "payee_setup.recipient_entry.paste_autofill.b7_80_100.short_1_5s": 73,
+    "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 116,
+    "payment_confirm.confirm_submit.pointer_movement.b6_60_80.instant_0_1s": 13,
+    "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 56,
+    "login.user_id_entry.typing_rhythm.b7_80_100.instant_0_1s": 87,
+    "general_navigation.nav_select.pointer_movement.b2_05_10.short_1_5s": 12,
+    "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 59,
+    "payment_entry.amount_entry.typing_rhythm.b7_80_100.short_1_5s": 70,
+    "general_navigation.nav_select.scroll_behavior.b7_80_100.short_1_5s": 71,
+    "payment_confirm.confirm_submit.pointer_movement.b5_40_60.instant_0_1s": 18,
+    "step_up_code.otp_entry.typing_rhythm.b6_60_80.instant_0_1s": 34,
+    "general_navigation.nav_select.pointer_movement.b7_80_100.instant_0_1s": 6,
+    "payment_confirm.confirm_submit.pointer_movement.b4_20_40.short_1_5s": 49,
+    "general_navigation.nav_select.pointer_movement.b7_80_100.short_1_5s": 25,
+    "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.short_1_5s": 120,
+    "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 40,
+    "general_navigation.nav_select.pointer_movement.b5_40_60.short_1_5s": 44,
+    "payment_confirm.confirm_submit.pointer_movement.b5_40_60.short_1_5s": 42,
+    "general_navigation.nav_select.pointer_movement.b6_60_80.short_1_5s": 40,
+    "payment_entry.amount_entry.typing_rhythm.b6_60_80.instant_0_1s": 28,
+    "payment_confirm.confirm_submit.pointer_movement.b7_80_100.short_1_5s": 17,
+    "payee_setup.recipient_entry.paste_autofill.b5_40_60.short_1_5s": 1,
+    "general_navigation.nav_select.pointer_movement.b3_10_20.short_1_5s": 16,
+    "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.instant_0_1s": 31,
+    "payee_setup.recipient_entry.paste_autofill.b7_80_100.instant_0_1s": 13,
+    "payment_confirm.confirm_submit.pointer_movement.b6_60_80.short_1_5s": 46,
+    "login.password_entry.typing_rhythm.b7_80_100.short_1_5s": 60,
+    "general_navigation.nav_select.pointer_movement.b5_40_60.instant_0_1s": 9,
+    "payee_setup.recipient_entry.paste_autofill.b6_60_80.instant_0_1s": 28,
+    "general_navigation.nav_select.scroll_behavior.b7_80_100.instant_0_1s": 15,
+    "payment_confirm.confirm_submit.pointer_movement.b2_05_10.instant_0_1s": 3,
+    "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 24,
+    "step_up_code.otp_entry.typing_rhythm.b7_80_100.instant_0_1s": 20,
+    "payment_confirm.confirm_submit.pointer_movement.b2_05_10.short_1_5s": 11,
+    "payment_entry.amount_entry.typing_rhythm.b7_80_100.instant_0_1s": 12,
+    "payment_confirm.confirm_submit.pointer_movement.b3_10_20.instant_0_1s": 9,
+    "payee_setup.recipient_entry.paste_autofill.b4_20_40.short_1_5s": 2,
+    "general_navigation.nav_select.pointer_movement.b3_10_20.instant_0_1s": 7,
+    "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 21,
+    "payment_confirm.confirm_submit.pointer_movement.b4_20_40.instant_0_1s": 6,
+    "payment_confirm.confirm_submit.pointer_movement.b7_80_100.instant_0_1s": 5,
+    "login.password_entry.typing_rhythm.b6_60_80.instant_0_1s": 33,
+    "payment_confirm.confirm_submit.pointer_movement.b1_01_05.short_1_5s": 2,
+    "general_navigation.nav_select.pointer_movement.b4_20_40.instant_0_1s": 11,
+    "general_navigation.nav_select.pointer_movement.b2_05_10.instant_0_1s": 1,
+    "payee_setup.recipient_entry.paste_autofill.b4_20_40.instant_0_1s": 1
+  },
+  "transition_counts": {
+    "login.user_id_entry.typing_rhythm.b6_60_80.instant_0_1s": {
+      "login.password_entry.typing_rhythm.b6_60_80.short_1_5s": 74,
+      "login.password_entry.typing_rhythm.b7_80_100.instant_0_1s": 17,
+      "login.password_entry.typing_rhythm.b7_80_100.short_1_5s": 40,
+      "login.password_entry.typing_rhythm.b6_60_80.instant_0_1s": 22
+    },
+    "login.password_entry.typing_rhythm.b6_60_80.short_1_5s": {
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.short_1_5s": 60,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.short_1_5s": 36,
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.instant_0_1s": 18,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.instant_0_1s": 9
+    },
+    "step_up_code.otp_entry.typing_rhythm.b6_60_80.short_1_5s": {
+      "general_navigation.nav_select.pointer_movement.b6_60_80.instant_0_1s": 9,
+      "general_navigation.nav_select.pointer_movement.b7_80_100.short_1_5s": 14,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.short_1_5s": 22,
+      "general_navigation.nav_select.pointer_movement.b4_20_40.short_1_5s": 27,
+      "general_navigation.nav_select.pointer_movement.b6_60_80.short_1_5s": 15,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.instant_0_1s": 6,
+      "general_navigation.nav_select.pointer_movement.b3_10_20.instant_0_1s": 3,
+      "general_navigation.nav_select.pointer_movement.b3_10_20.short_1_5s": 6,
+      "general_navigation.nav_select.pointer_movement.b2_05_10.short_1_5s": 4,
+      "general_navigation.nav_select.pointer_movement.b7_80_100.instant_0_1s": 1,
+      "general_navigation.nav_select.pointer_movement.b4_20_40.instant_0_1s": 8
+    },
+    "general_navigation.nav_select.pointer_movement.b6_60_80.instant_0_1s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 8,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 7,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 1,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 1
+    },
+    "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": {
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.short_1_5s": 74,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.short_1_5s": 29,
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.instant_0_1s": 14,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.instant_0_1s": 5
+    },
+    "payment_entry.amount_entry.typing_rhythm.b6_60_80.short_1_5s": {
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.instant_0_1s": 6,
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.short_1_5s": 42,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.short_1_5s": 68,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.instant_0_1s": 14
+    },
+    "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.instant_0_1s": {
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.short_1_5s": 7,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.instant_0_1s": 1,
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.short_1_5s": 3,
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.instant_0_1s": 1
+    },
+    "payee_setup.recipient_entry.paste_autofill.b6_60_80.short_1_5s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": 21,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.short_1_5s": 31,
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 61,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.instant_0_1s": 9
+    },
+    "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": {
+      "payment_confirm.confirm_submit.pointer_movement.b3_10_20.short_1_5s": 4,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.short_1_5s": 8,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.short_1_5s": 10,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.instant_0_1s": 4,
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.short_1_5s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b6_60_80.short_1_5s": 6,
+      "payment_confirm.confirm_submit.pointer_movement.b7_80_100.short_1_5s": 3,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.instant_0_1s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b3_10_20.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 6,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 4,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 7,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 2
+    },
+    "login.password_entry.typing_rhythm.b7_80_100.instant_0_1s": {
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.short_1_5s": 9,
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.short_1_5s": 10,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.instant_0_1s": 2,
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.instant_0_1s": 3
+    },
+    "step_up_code.otp_entry.typing_rhythm.b7_80_100.short_1_5s": {
+      "general_navigation.nav_select.pointer_movement.b4_20_40.short_1_5s": 14,
+      "general_navigation.nav_select.pointer_movement.b2_05_10.short_1_5s": 4,
+      "general_navigation.nav_select.pointer_movement.b6_60_80.short_1_5s": 15,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.short_1_5s": 11,
+      "general_navigation.nav_select.pointer_movement.b3_10_20.short_1_5s": 4,
+      "general_navigation.nav_select.pointer_movement.b6_60_80.instant_0_1s": 5,
+      "general_navigation.nav_select.pointer_movement.b7_80_100.short_1_5s": 8,
+      "general_navigation.nav_select.pointer_movement.b4_20_40.instant_0_1s": 1,
+      "general_navigation.nav_select.pointer_movement.b7_80_100.instant_0_1s": 3,
+      "general_navigation.nav_select.pointer_movement.b3_10_20.instant_0_1s": 4,
+      "general_navigation.nav_select.pointer_movement.b2_05_10.instant_0_1s": 1,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.instant_0_1s": 1
+    },
+    "general_navigation.nav_select.pointer_movement.b4_20_40.short_1_5s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 5,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 28,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 11,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 8
+    },
+    "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": {
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.short_1_5s": 17,
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.instant_0_1s": 7,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.short_1_5s": 12,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.instant_0_1s": 2
+    },
+    "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.short_1_5s": {
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.short_1_5s": 24,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.short_1_5s": 40,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.instant_0_1s": 8,
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.instant_0_1s": 5
+    },
+    "payee_setup.recipient_entry.paste_autofill.b7_80_100.short_1_5s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 33,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.short_1_5s": 26,
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": 11,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.instant_0_1s": 3
+    },
+    "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": {
+      "payment_confirm.confirm_submit.pointer_movement.b6_60_80.instant_0_1s": 7,
+      "payment_confirm.confirm_submit.pointer_movement.b3_10_20.short_1_5s": 6,
+      "payment_confirm.confirm_submit.pointer_movement.b7_80_100.short_1_5s": 9,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.short_1_5s": 25,
+      "payment_confirm.confirm_submit.pointer_movement.b6_60_80.short_1_5s": 23,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.instant_0_1s": 5,
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.short_1_5s": 5,
+      "payment_confirm.confirm_submit.pointer_movement.b3_10_20.instant_0_1s": 6,
+      "payment_confirm.confirm_submit.pointer_movement.b7_80_100.instant_0_1s": 3,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.short_1_5s": 23,
+      "payment_confirm.confirm_submit.pointer_movement.b1_01_05.short_1_5s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.instant_0_1s": 2,
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.instant_0_1s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b6_60_80.instant_0_1s": {
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 4,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 2,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 4,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 3
+    },
+    "login.user_id_entry.typing_rhythm.b7_80_100.instant_0_1s": {
+      "login.password_entry.typing_rhythm.b6_60_80.short_1_5s": 49,
+      "login.password_entry.typing_rhythm.b7_80_100.short_1_5s": 20,
+      "login.password_entry.typing_rhythm.b7_80_100.instant_0_1s": 7,
+      "login.password_entry.typing_rhythm.b6_60_80.instant_0_1s": 11
+    },
+    "general_navigation.nav_select.pointer_movement.b2_05_10.short_1_5s": {
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 5,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 2,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 4,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 1
+    },
+    "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": {
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.short_1_5s": 24,
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.short_1_5s": 26,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.instant_0_1s": 3,
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.instant_0_1s": 6
+    },
+    "payment_entry.amount_entry.typing_rhythm.b7_80_100.short_1_5s": {
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.short_1_5s": 24,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.short_1_5s": 33,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.instant_0_1s": 11,
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.instant_0_1s": 2
+    },
+    "general_navigation.nav_select.scroll_behavior.b7_80_100.short_1_5s": {
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.instant_0_1s": 6,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.short_1_5s": 14,
+      "payment_confirm.confirm_submit.pointer_movement.b6_60_80.instant_0_1s": 6,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.short_1_5s": 10,
+      "payment_confirm.confirm_submit.pointer_movement.b6_60_80.short_1_5s": 13,
+      "payment_confirm.confirm_submit.pointer_movement.b7_80_100.short_1_5s": 3,
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.short_1_5s": 4,
+      "payment_confirm.confirm_submit.pointer_movement.b3_10_20.instant_0_1s": 3,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.instant_0_1s": 2,
+      "payment_confirm.confirm_submit.pointer_movement.b3_10_20.short_1_5s": 8,
+      "payment_confirm.confirm_submit.pointer_movement.b7_80_100.instant_0_1s": 2
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b5_40_60.instant_0_1s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 11,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 4,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 3
+    },
+    "step_up_code.otp_entry.typing_rhythm.b6_60_80.instant_0_1s": {
+      "general_navigation.nav_select.pointer_movement.b7_80_100.instant_0_1s": 2,
+      "general_navigation.nav_select.pointer_movement.b3_10_20.short_1_5s": 5,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.short_1_5s": 8,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.instant_0_1s": 1,
+      "general_navigation.nav_select.pointer_movement.b6_60_80.instant_0_1s": 3,
+      "general_navigation.nav_select.pointer_movement.b4_20_40.short_1_5s": 7,
+      "general_navigation.nav_select.pointer_movement.b6_60_80.short_1_5s": 3,
+      "general_navigation.nav_select.pointer_movement.b2_05_10.short_1_5s": 2,
+      "general_navigation.nav_select.pointer_movement.b7_80_100.short_1_5s": 1,
+      "general_navigation.nav_select.pointer_movement.b4_20_40.instant_0_1s": 2
+    },
+    "general_navigation.nav_select.pointer_movement.b7_80_100.instant_0_1s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 3,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 2,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b4_20_40.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 26,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 10,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 5,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 8
+    },
+    "general_navigation.nav_select.pointer_movement.b7_80_100.short_1_5s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 6,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 13,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 3,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 3
+    },
+    "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.short_1_5s": {
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.short_1_5s": 34,
+      "payee_setup.recipient_entry.paste_autofill.b5_40_60.short_1_5s": 1,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.short_1_5s": 62,
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.instant_0_1s": 5,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.instant_0_1s": 16,
+      "payee_setup.recipient_entry.paste_autofill.b4_20_40.instant_0_1s": 1,
+      "payee_setup.recipient_entry.paste_autofill.b4_20_40.short_1_5s": 1
+    },
+    "general_navigation.nav_select.pointer_movement.b5_40_60.short_1_5s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 22,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 11,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 8,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 3
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b5_40_60.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 23,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 2,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 8,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 9
+    },
+    "general_navigation.nav_select.pointer_movement.b6_60_80.short_1_5s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 22,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 8,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 7,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 3
+    },
+    "payment_entry.amount_entry.typing_rhythm.b6_60_80.instant_0_1s": {
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.instant_0_1s": 3,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.short_1_5s": 12,
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.short_1_5s": 9,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.instant_0_1s": 4
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b7_80_100.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 10,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 2,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 5
+    },
+    "payee_setup.recipient_entry.paste_autofill.b5_40_60.short_1_5s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 1
+    },
+    "general_navigation.nav_select.pointer_movement.b3_10_20.short_1_5s": {
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 8,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 4,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 4
+    },
+    "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.instant_0_1s": {
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.instant_0_1s": 2,
+      "payee_setup.recipient_entry.paste_autofill.b4_20_40.short_1_5s": 1,
+      "payee_setup.recipient_entry.paste_autofill.b7_80_100.short_1_5s": 12,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.short_1_5s": 13,
+      "payee_setup.recipient_entry.paste_autofill.b6_60_80.instant_0_1s": 3
+    },
+    "payee_setup.recipient_entry.paste_autofill.b7_80_100.instant_0_1s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 7,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.short_1_5s": 3,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.instant_0_1s": 2,
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b6_60_80.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 25,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 7,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 8,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 6
+    },
+    "login.password_entry.typing_rhythm.b7_80_100.short_1_5s": {
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.short_1_5s": 30,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.short_1_5s": 16,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.instant_0_1s": 6,
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.instant_0_1s": 8
+    },
+    "general_navigation.nav_select.pointer_movement.b5_40_60.instant_0_1s": {
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 2,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 5,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 1,
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 1
+    },
+    "payee_setup.recipient_entry.paste_autofill.b6_60_80.instant_0_1s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": 3,
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 13,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.short_1_5s": 11,
+      "general_navigation.nav_select.scroll_behavior.b7_80_100.instant_0_1s": 1
+    },
+    "general_navigation.nav_select.scroll_behavior.b7_80_100.instant_0_1s": {
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.instant_0_1s": 3,
+      "payment_confirm.confirm_submit.pointer_movement.b4_20_40.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b3_10_20.short_1_5s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b6_60_80.short_1_5s": 4,
+      "payment_confirm.confirm_submit.pointer_movement.b5_40_60.short_1_5s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b7_80_100.short_1_5s": 2,
+      "payment_confirm.confirm_submit.pointer_movement.b2_05_10.short_1_5s": 1,
+      "payment_confirm.confirm_submit.pointer_movement.b1_01_05.short_1_5s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b2_05_10.instant_0_1s": {
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 1,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 2
+    },
+    "step_up_code.otp_entry.typing_rhythm.b7_80_100.instant_0_1s": {
+      "general_navigation.nav_select.pointer_movement.b6_60_80.short_1_5s": 7,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.instant_0_1s": 1,
+      "general_navigation.nav_select.pointer_movement.b4_20_40.short_1_5s": 4,
+      "general_navigation.nav_select.pointer_movement.b2_05_10.short_1_5s": 2,
+      "general_navigation.nav_select.pointer_movement.b5_40_60.short_1_5s": 3,
+      "general_navigation.nav_select.pointer_movement.b7_80_100.short_1_5s": 2,
+      "general_navigation.nav_select.pointer_movement.b3_10_20.short_1_5s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b2_05_10.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 6,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 3,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 1
+    },
+    "payment_entry.amount_entry.typing_rhythm.b7_80_100.instant_0_1s": {
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.short_1_5s": 7,
+      "payee_setup.recipient_entry.correction_form_behavior.b6_60_80.instant_0_1s": 2,
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.instant_0_1s": 1,
+      "payee_setup.recipient_entry.correction_form_behavior.b7_80_100.short_1_5s": 2
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b3_10_20.instant_0_1s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 4,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 2,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 2,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 1
+    },
+    "payee_setup.recipient_entry.paste_autofill.b4_20_40.short_1_5s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.instant_0_1s": 2
+    },
+    "general_navigation.nav_select.pointer_movement.b3_10_20.instant_0_1s": {
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": 1,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 5,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 1
+    },
+    "payment_entry.amount_entry.field_hesitation.b7_80_100.instant_0_1s": {
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.short_1_5s": 13,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.short_1_5s": 5,
+      "payment_entry.amount_entry.typing_rhythm.b7_80_100.instant_0_1s": 2,
+      "payment_entry.amount_entry.typing_rhythm.b6_60_80.instant_0_1s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b4_20_40.instant_0_1s": {
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 4,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.instant_0_1s": 1
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b7_80_100.instant_0_1s": {
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.short_1_5s": 1,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 3
+    },
+    "login.password_entry.typing_rhythm.b6_60_80.instant_0_1s": {
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.instant_0_1s": 5,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.short_1_5s": 10,
+      "step_up_code.otp_entry.typing_rhythm.b6_60_80.short_1_5s": 15,
+      "step_up_code.otp_entry.typing_rhythm.b7_80_100.instant_0_1s": 3
+    },
+    "payment_confirm.confirm_submit.pointer_movement.b1_01_05.short_1_5s": {
+      "payment_confirm.confirm_submit.touch_gesture.b7_80_100.instant_0_1s": 1,
+      "payment_confirm.confirm_submit.touch_gesture.b6_60_80.short_1_5s": 1
+    },
+    "general_navigation.nav_select.pointer_movement.b4_20_40.instant_0_1s": {
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 5,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.short_1_5s": 4,
+      "payment_entry.amount_entry.field_hesitation.b6_60_80.instant_0_1s": 2
+    },
+    "general_navigation.nav_select.pointer_movement.b2_05_10.instant_0_1s": {
+      "payment_entry.amount_entry.field_hesitation.b7_80_100.short_1_5s": 1
+    },
+    "payee_setup.recipient_entry.paste_autofill.b4_20_40.instant_0_1s": {
+      "general_navigation.nav_select.scroll_behavior.b6_60_80.short_1_5s": 1
+    }
+  }
+}

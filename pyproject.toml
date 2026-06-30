@@ -1,0 +1,24 @@
+[project]
+name = "prahari-sdk"
+version = "0.1.0"
+description = "Browser SDK and scoring API for PRAHARI behavioral-risk authentication prototypes"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "joblib",
+  "numpy",
+  "pandas",
+  "pydantic",
+  "scikit-learn>=1.8,<1.9",
+  "torch",
+  "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

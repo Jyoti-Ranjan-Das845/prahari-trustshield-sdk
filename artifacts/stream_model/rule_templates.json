@@ -1,0 +1,7 @@
+{
+  "templates": [
+    "bulk_input -> instant_submit",
+    "payee_setup -> payment_confirm with short delta",
+    "multiple medium/high family anomalies"
+  ]
+}
